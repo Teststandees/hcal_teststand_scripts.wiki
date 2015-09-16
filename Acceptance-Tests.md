@@ -1,5 +1,5 @@
 # Introduction
-The acceptance tests are a set of tests which will be run on each QIE card in order to validate it for use in the HF subdetector. You can view the full set of the tests on [`hcalts` > `Setup`](http://hcalts.cern.ch/cgi-bin/ePortage/testSetup.py). Five of these tests are python scripts which we will run on boards that have passed the more basic tests. These five script tests are listed below.
+The acceptance tests are a set of tests which will be run on each QIE card in order to validate it for use in the HF subdetector. You can view the full set of the tests on [`hcalts` > `Setup`](http://hcalts.cern.ch/cgi-bin/ePortage/testSetup.py). Five of these tests are python scripts which will be run on boards that have passed the more basic tests. These five script tests are described below.
 
 ## The Acceptance Test Scripts
 A list of the acceptance test scripts, displaying the associated [database name](http://hcalts.cern.ch/cgi-bin/ePortage/testSetup.py):
