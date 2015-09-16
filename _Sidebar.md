@@ -1,4 +1,5 @@
 ## [[FAQ]]
+## [[Package documentation|Documentation]]
 ## [[Acceptance tests]]
 * [[at_ped]]
 * [[at_reg]]
