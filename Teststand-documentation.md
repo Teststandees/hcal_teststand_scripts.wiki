@@ -1,5 +1,5 @@
 # Glossary
-* [**ADC**](https://en.wikipedia.org/wiki/Analog-to-digital_converter) - "Analog-to-digital converter", might refer to the "ADC code" returned by the QIE every BX
+* [**ADC**](https://en.wikipedia.org/wiki/Analog-to-digital_converter) - "Analog-to-digital converter", might refer to the "ADC code" returned by a QIE every BX
 * **AKA** - "Also known as"
 * **[[AMC13]]**
 * [**ASIC**](https://en.wikipedia.org/wiki/Application-specific_integrated_circuit) - "Application-specific integrated circuit"
@@ -18,5 +18,6 @@
 * **[[QIE card]]** - The FE card that that contains a number of QIEs, IGLOO2s, Bridges, VTTXs, etc.
 * **[[uHTR]]** - "Micro ?"
 * [**uTCA**](https://en.wikipedia.org/wiki/Advanced_Mezzanine_Card#MicroTCA_.28.CE.BCTCA.29) - "Micro telecommunications computing architecture", the technical name (standard) for the type of BE crate we use
+* [**TDC**](https://en.wikipedia.org/wiki/Time-to-digital_converter) - "Time-to-digital converter", might refer to the "TDC code" returned by a QIE every BX
 * **[[TTC]]**
 * **[[VTTX]]** - "?"
