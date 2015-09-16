@@ -1,5 +1,7 @@
 ## [[FAQ]]
 ## [[Package documentation]]
+* `[[teststand]]`
+
 ## [[Teststand documentation]]
 * [[QIE card]]
 * [[uHTR]]
