@@ -20,6 +20,7 @@
 * **[[IGLOO2]]** - "?", AKA IGLOO
 * **[[MCH]]**
 * **[[ngFEC]]** - "Next generation front-end controller"
+* [**ROOT**](https://root.cern.ch/) - A data analysis, visualization, and storage framework
 * **[[QIE]]** - "Charge integrator and encoder", an ADC ASIC chip
 * **[[QIE card]]** - The FE card that that contains a number of QIEs, IGLOO2s, Bridges, VTTXs, etc.
 * **[[uHTR]]** - "Micro ?"
