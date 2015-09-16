@@ -1,3 +1,5 @@
+*Not to be confused with the [[QIE card]].*
+
 # Overview
 The primary ADC chip of the CMS HCAL detector.
 
