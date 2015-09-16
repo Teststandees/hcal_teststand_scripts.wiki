@@ -1,5 +1,5 @@
-## Troubleshooting
-
+# ROOT
+## Command not found
 If you're on `hcal904daq02` and running `root` results in
 ```
 -bash: root: command not found
