@@ -1,9 +1,10 @@
 # Glossary
-* [**ADC**](https://en.wikipedia.org/wiki/Analog-to-digital_converter) - "Analog-to-digital converter"
+* [**ADC**](https://en.wikipedia.org/wiki/Analog-to-digital_converter) - "Analog-to-digital converter", might refer to the "ADC code" returned by the QIE every BX
 * **AKA** - "Also known as"
 * **[[AMC13]]**
 * [**ASIC**](https://en.wikipedia.org/wiki/Application-specific_integrated_circuit) - "Application-specific integrated circuit"
 * **[[BE]]** - "Back-end"
+* **BX** - "Bunch crossing", a 25 ns period of time
 * **[[CAPID|CID]]** - "Capacitor ID", AKA CID
 * **[[CID]]** - "Capacitor ID", AKA CAPID
 * **[[FC7]]**
