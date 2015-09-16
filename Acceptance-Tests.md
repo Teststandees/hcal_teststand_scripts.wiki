@@ -9,3 +9,17 @@ A list of the acceptance test scripts, displaying the associated [database name]
 1. `at_lnk.py`: "link pattern"
 1. `at_cid.py`: "cap ID rotation"
 1. `at_ici.py`: "Internal Q Inj."
+
+# Procedure
+## Overview
+For each QIE card, the acceptance test results will be entered into the [appropriate entry](http://hcalts.cern.ch/cgi-bin/ePortage/summary.py), identified by the QIE card's serial number. There is a [bijection](https://en.wikipedia.org/wiki/Bijection) between the card's serial number and unique ID.
+
+## Steps
+1. Perform the test.
+1. Click the name of the test you just ran in the [entry of the card you're testing](http://hcalts.cern.ch/cgi-bin/ePortage/summary.py).
+1. Select the correct `Tester` name.
+1. Check `Successful?` you think the test was successful. If you think it was a failure, don't check this box.
+1. Enter a comment about why you think the test was a success or failure.
+1. In `Attachment 1`, upload the `png` image you used to determine the success of the test.
+1. In `Attachment 2`, upload the associated `root` file.
+1. Click `Add Test`.
