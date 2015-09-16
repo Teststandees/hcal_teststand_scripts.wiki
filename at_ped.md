@@ -7,3 +7,13 @@ To run this [[acceptance test|Acceptance tests]], run
 python at_ped.py -q [unique_id]
 ```
 where `[unique_id]` represents the unique ID of the QIE card you're running the test on.
+
+# Results
+Each time you run the test, the following items are written to the `?` directory:
+* `yymmdd_hhmmss_cid.png` - An image containing the following:
+    * A histogram of each QIE's CID's mean pedestal ADC code (96 entries)
+    * A histogram of the associated standard deviations (96 entries)
+    * A graph displaying the same values together (96 entries) - The *x*-axis is CID number, the *y*-axis is mean ADC code, and the *y* error bars indicate the standard deviation.
+* `yymmdd_hhmmss_cid.root` - A ROOT file containing the above histograms along with the following:
+    * `hn` - The original histograms from the uHTR tool.
+    * `?` - The pedestal distributions for each QIE's CID, from which the results in the image above are derived.
