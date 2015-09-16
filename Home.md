@@ -1,1 +1,2 @@
-Welcome to the hcal_teststand_scripts wiki!
+* [[Acceptance tests]]
+* [[FAQ]] - Frequently asked questions
