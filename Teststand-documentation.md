@@ -6,11 +6,17 @@
 * **[[BE]]** - "Back-end"
 * **BX** - "Bunch crossing", a 25 ns period of time
 * **[[CAPID|CID]]** - "Capacitor ID", AKA CID
+* [**CMS**](https://en.wikipedia.org/wiki/Compact_Muon_Solenoid) - "Compact Muon Solenoid" experiment
 * **[[CID]]** - "Capacitor ID", AKA CAPID
 * **[[FC7]]**
 * **[[FE]]** - "Front-end"
 * [**FIFO**](https://en.wikipedia.org/wiki/FIFO_%28computing_and_electronics%29) - "First in, first out", the name of a method for data management and also used as the name of some physical components that use said method
 * **[[GLIB]]**
+* **HB** - "Hadronic barrel", a component of HCAL
+* **HBHE** - "Hadronic barrel and hadronic endcap", two components of HCAL that are often conceptually combined
+* [**HCAL**](https://en.wikipedia.org/wiki/Compact_Muon_Solenoid#Layer_3_.E2.80.93_The_Hadronic_Calorimeter) - "Hadronic calorimeter", a subdetector of CMS
+* **HE** - "Hadronic endcap", a component of the HCAL
+* **HF** - "Hadronic forward", a component of the HCAL
 * **[[IGLOO2]]** - "?", AKA IGLOO
 * **[[MCH]]**
 * **[[ngFEC]]** - "Next generation front-end controller"
