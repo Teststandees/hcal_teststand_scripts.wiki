@@ -1,3 +1,7 @@
+# Teststand
+## What does ____ mean?
+Check out the [[glossary|Teststand documentation#Glossary]].
+
 # ROOT
 ## Command not found
 If you're on `hcal904daq02` and running `root` results in
