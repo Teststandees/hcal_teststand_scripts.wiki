@@ -8,13 +8,14 @@
 * **[[CID]]** - "Capacitor ID", AKA CAPID
 * **[[FC7]]**
 * **[[FE]]** - "Front-end"
+* [**FIFO**](https://en.wikipedia.org/wiki/FIFO_%28computing_and_electronics%29) - "First in, first out", the name of a method for data management and also used as the name of some physical components that use said method
 * **[[GLIB]]**
 * **[[IGLOO2]]** - "?", AKA IGLOO
 * **[[MCH]]**
 * **[[ngFEC]]** - "Next generation front-end controller"
 * **[[QIE]]** - "Charge integrator and encoder", an ADC ASIC chip
 * **[[QIE card]]** - The FE card that that contains a number of QIEs, IGLOO2s, Bridges, VTTXs, etc.
-* **[[uHTR]]** - "micro ?"
-* [**uTCA**](https://en.wikipedia.org/wiki/Advanced_Mezzanine_Card#MicroTCA_.28.CE.BCTCA.29) - "micro telecommunications computing architecture", the technical name (standard) for the type of BE crate we use
+* **[[uHTR]]** - "Micro ?"
+* [**uTCA**](https://en.wikipedia.org/wiki/Advanced_Mezzanine_Card#MicroTCA_.28.CE.BCTCA.29) - "Micro telecommunications computing architecture", the technical name (standard) for the type of BE crate we use
 * **[[TTC]]**
 * **[[VTTX]]** - "?"
