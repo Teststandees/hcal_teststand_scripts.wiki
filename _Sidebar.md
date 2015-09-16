@@ -1,6 +1,6 @@
 ## [[FAQ]]
 ## [[Package documentation]]
-* `[[teststand]]`
+* [[teststand]]
 
 ## [[Teststand documentation]]
 * [[QIE card]]
