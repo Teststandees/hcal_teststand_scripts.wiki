@@ -4,11 +4,11 @@ The acceptance tests are a set of tests which will be run on each QIE card in or
 ## The acceptance test scripts
 A list of the acceptance test scripts, displaying the associated [database name](http://hcalts.cern.ch/cgi-bin/ePortage/testSetup.py):
 
-1. `at_ped.py`: "raw ped"
-1. `at_reg.py`: "register test"
-1. `at_lnk.py`: "link pattern"
-1. `at_cid.py`: "cap ID rotation"
-1. `at_ici.py`: "Internal Q Inj."
+1. [`at_ped.py`](https://github.com/Teststandees/hcal_teststand_scripts/wiki/at_ped): "raw ped"
+1. [`at_reg.py`](https://github.com/Teststandees/hcal_teststand_scripts/wiki/at_reg): "register test"
+1. [`at_lnk.py`](https://github.com/Teststandees/hcal_teststand_scripts/wiki/at_lnk): "link pattern"
+1. [`at_cid.py`](https://github.com/Teststandees/hcal_teststand_scripts/wiki/at_cid): "cap ID rotation"
+1. [`at_ici.py`](https://github.com/Teststandees/hcal_teststand_scripts/wiki/at_ici): "Internal Q Inj."
 
 # Procedure
 ## Overview
