@@ -18,7 +18,7 @@
 * **HE** - "Hadronic endcap", a component of the HCAL
 * **HF** - "Hadronic forward", a component of the HCAL
 * **[[IGLOO2]]** - "?", AKA IGLOO
-* **[[MCH]]**
+* **[[MCH]]** - "uTCA carrier hub"
 * **[[ngFEC]]** - "Next generation front-end controller"
 * [**ROOT**](https://root.cern.ch/) - A data analysis, visualization, and storage framework
 * **[[QIE]]** - "Charge integrator and encoder", an ADC ASIC chip
