@@ -1,6 +1,7 @@
 ## [[FAQ]]
 ## [[Package documentation]]
-* [[teststand]]
+* [[teststand]] - The teststand class
+* [[tests.acceptance]] - The acceptance test class
 
 ## [[Teststand documentation]]
 * [[QIE card]]
