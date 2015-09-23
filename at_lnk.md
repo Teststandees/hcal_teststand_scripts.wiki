@@ -13,4 +13,4 @@ Each time you run the test, the following items are written to the `data/at_resu
 * `yymmdd_hhmmss_lnk.png` - An image containing the following:
     * A histogram of each link's link pattern test error rate.
     * A histogram of each link's link error rate as read by the uHTR.
-* `yymmdd_hhmmss_ped.root` - A ROOT file containing the above histograms.
+* `yymmdd_hhmmss_lnk.root` - A ROOT file containing the above histograms.
