@@ -1,0 +1,1 @@
+The capacitor ID (CID) value of a [[QIE chip|QIE]] identifies the physical capacitor that computed the ADC code.
