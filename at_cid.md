@@ -4,9 +4,9 @@ The [`at_cid.py`](https://github.com/Teststandees/hcal_teststand_scripts/blob/de
 # Procedure
 To run this [[acceptance test|Acceptance tests]], run
 ```
-python at_cid.py -t [teststand_name]
+python at_cid.py -t [teststand_name] -n [n_reads]
 ```
-where `[teststand_name]` represents the name of the teststand as recorded in `teststands.txt` (the default is `904at`).
+where `[teststand_name]` represents the name of the teststand as recorded in `teststands.txt` (the default is `904at`) and `[n_reads]` is the integer number of groups of 100 BXs that will be analyzed per clock phase setting.
 
 # Results
 Each time you run the test, the following items are written to the `data/at_results/[unique_id]/at_cid/yymmdd_hhmmss` directory:
