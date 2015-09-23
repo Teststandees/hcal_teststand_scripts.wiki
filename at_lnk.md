@@ -11,7 +11,7 @@ where `[teststand_name]` represents the name of the teststand as recorded in `te
 # Results
 Each time you run the test, the following items are written to the `data/at_results/[unique_id]/at_lnk/yymmdd_hhmmss` directory:
 * `yymmdd_hhmmss_lnk.png` - An image containing the following:
-    * A histogram of each link's link pattern test error rate.
+    * A histogram of each link's link pattern test error rate. The red filled section indicates errors in the string pattern and the unfilled orange histogram indicates counter errors.
     * A histogram of each link's link error rate as read by the uHTR.
 * `yymmdd_hhmmss_lnk.root` - A ROOT file containing the above histograms.
 
@@ -55,5 +55,4 @@ BXs read out: 100
 and there will be red and/or orange in at least one plot.
 
 ### More details:
-* An error rate of `0.75` usually means the CID is a reasonable value (`0`, `1`, `2`, or `3`) but isn't rotating.
-* An error rate of `1.00` usually means the CID always `-1`.
+* The orange line on the left histogram means things are bad!
