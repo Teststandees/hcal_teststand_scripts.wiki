@@ -16,4 +16,4 @@ Each time you run the test, the following items are written to the `data/at_resu
     * A graph displaying the same values together (96 entries) - The *x*-axis is CID number, the *y*-axis is mean ADC code, and the *y* error bars indicate the standard deviation.
 * `yymmdd_hhmmss_ped.root` - A ROOT file containing the above histograms along with the following:
     * `hn` - The original histograms from the uHTR tool.
-    * `?` - The pedestal distributions for each QIE's CID, from which the results in the image above are derived.
+    * `mean`, `rms`, and `PedestalvsChannel` - The pedestal distributions for each QIE's CID, from which the results in the image above are derived.
