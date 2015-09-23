@@ -16,3 +16,4 @@ Each time you run the test, the following items are written to the `data/at_resu
 
 ## Analysis
 * An error rate of `0.75` usually means the CID is a reasonable value (`0`, `1`, `2`, or `3`) but isn't rotating.
+* An error rate of `1.00` usually means the CID always `-1`.
