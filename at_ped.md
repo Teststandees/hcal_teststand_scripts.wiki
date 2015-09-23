@@ -4,9 +4,9 @@ The [`at_ped.py`](https://github.com/Teststandees/hcal_teststand_scripts) [[acce
 # Procedure
 To run this [[acceptance test|Acceptance tests]], run
 ```
-python at_ped.py -q [unique_id]
+python at_ped.py -t [teststand_name]
 ```
-where `[unique_id]` represents the unique ID of the QIE card you're running the test on.
+where `[teststand_name]` represents the name of the teststand as recorded in `teststands.txt` (the default is `904at`).
 
 # Results
 Each time you run the test, the following items are written to the `data/at_results/[unique_id]/yymmdd_hhmmss` directory:
