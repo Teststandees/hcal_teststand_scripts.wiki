@@ -9,7 +9,7 @@ python at_ped.py -q [unique_id]
 where `[unique_id]` represents the unique ID of the QIE card you're running the test on.
 
 # Results
-Each time you run the test, the following items are written to the `?` directory:
+Each time you run the test, the following items are written to the `data/at_results/[unique_id]/yymmdd_hhmmss` directory:
 * `yymmdd_hhmmss_ped.png` - An image containing the following:
     * A histogram of each QIE's CID's mean pedestal ADC code (96 entries)
     * A histogram of the associated standard deviations (96 entries)
