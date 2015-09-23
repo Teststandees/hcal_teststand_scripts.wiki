@@ -13,3 +13,6 @@ Each time you run the test, the following items are written to the `data/at_resu
 * `yymmdd_hhmmss_cid.png` - An image containing the following:
     * A histogram for each QIE's CID rotation error rate for each clock phase setting. (24 histograms total)
 * `yymmdd_hhmmss_cid.root` - A ROOT file containing the above histograms.
+
+## Analysis
+* An error rate of `0.75` usually means the CID is a reasonable value (`0`, `1`, `2`, or `3`) but isn't rotating.
