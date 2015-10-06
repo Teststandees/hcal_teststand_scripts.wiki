@@ -4,6 +4,7 @@
 * [[tests.acceptance]] - The acceptance test class
 
 ## [[Teststand documentation]]
+* [[AMC13]]
 * [[QIE card]]
 * [[uHTR]]
 
