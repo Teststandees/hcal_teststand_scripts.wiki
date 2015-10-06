@@ -1,0 +1,7 @@
+All information about the AMC13 can be found at [http://amc13.info/ amc13.info].
+
+= IP Addresses =
+The default IP address is assigned based on the AMC13's serial number as explained [http://bucms.bu.edu/twiki/bin/view/BUCMSPublic/IPaddressAssignment here].
+
+= Firmware =
+A recipe for updating the firmware can be found [http://bucms.bu.edu/twiki/bin/view/BUCMSPublic/AMC13Tool2Recipes here].
