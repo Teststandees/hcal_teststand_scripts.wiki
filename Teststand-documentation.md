@@ -4,6 +4,7 @@
 * **[[AMC13]]**
 * [**ASIC**](https://en.wikipedia.org/wiki/Application-specific_integrated_circuit) - "Application-specific integrated circuit"
 * **[[BE]]** - "Back-end"
+* **[[BKP|Backplane]]**, Bkp - "Backplane", the backplane circuit board at the back of a FE crate
 * **BX** - "Bunch crossing", a 25 ns period of time
 * **[[CAPID|CID]]** - "Capacitor ID", AKA CID
 * [**CMS**](https://en.wikipedia.org/wiki/Compact_Muon_Solenoid) - "Compact Muon Solenoid" experiment
