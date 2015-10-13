@@ -20,6 +20,7 @@
 * **HF** - "Hadronic forward", a component of the HCAL
 * **[[IGLOO2]]** - "?", AKA IGLOO
 * **[[MCH]]** - "uTCA carrier hub"
+* **[[ngCCM]]** - "Next generation clock and control module"
 * **[[ngFEC]]** - "Next generation front-end controller"
 * [**ROOT**](https://root.cern.ch/) - A data analysis, visualization, and storage framework
 * **[[QIE]]** - "Charge integrator and encoder", an ADC ASIC chip
